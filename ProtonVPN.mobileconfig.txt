@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.vpn.managed</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.example.protonvpn.vpn</string>
+            <key>PayloadUUID</key>
+            <string>14ad579f-7f44-4d2c-96bf-25610caa3c74</string>
+            <key>PayloadDisplayName</key>
+            <string>Proton VPN IKEv2</string>
+            <key>UserDefinedName</key>
+            <string>Proton VPN</string>
+            <key>VPNType</key>
+            <string>IKEv2</string>
+            <key>IKEv2</key>
+            <dict>
+                <key>RemoteAddress</key>
+                <string>jp-ikev2.protonvpn.com</string>
+                <key>AuthenticationMethod</key>
+                <string>None</string>
+                <key>LocalIdentifier</key>
+                <string>Cy4uPttZ47KY8HuZ</string>
+                <key>RemoteIdentifier</key>
+                <string>jp-ikev2.protonvpn.com</string>
+                <key>UseExtendedAuthentication</key>
+                <true/>
+                <key>ExtendedAuthenticationUsername</key>
+                <string>Cy4uPttZ47KY8HuZ</string>
+                <key>ExtendedAuthenticationPassword</key>
+                <string>jo7JceqlBXV4u9oxx2ggAubowvCB5YEa</string>
+            </dict>
+        </dict>
+    </array>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadIdentifier</key>
+    <string>com.example.protonvpn.profile</string>
+    <key>PayloadUUID</key>
+    <string>dfef40c8-243d-4e68-bd85-433a3015e490</string>
+    <key>PayloadDisplayName</key>
+    <string>Proton VPN Profile</string>
+</dict>
+</plist>
